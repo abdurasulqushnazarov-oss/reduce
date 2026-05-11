@@ -15,13 +15,13 @@ const animalCounts = animals1R.reduce((acc, curr) => {
 
 //====================================================================================================
 
-// 2-MASALA (Sum of positive numbers)
+// 2-MASALA
 const nums2R = [1, -4, 12, 0, -3, 29, -150];
 const sum2R = nums2R.reduce((acc, curr) => (curr > 0 ? acc + curr : acc), 0);
 
 //====================================================================================================
 
-// 3-MASALA (Remove duplicates - Keep first)
+// 3-MASALA
 const dups3R = [1, 2, 2, 3, 4, 4, 5];
 const unique3R = dups3R.reduce((acc, curr) => {
   if (!acc.includes(curr)) acc.push(curr);
@@ -30,12 +30,12 @@ const unique3R = dups3R.reduce((acc, curr) => {
 
 //====================================================================================================
 
-// 4-MASALA (Sum of all product prices)
+// 4-MASALA
 const totalSum4R = products.reduce((acc, curr) => acc + curr.price, 0);
 
 //====================================================================================================
 
-// 5-MASALA (Average percent of pupils)
+// 5-MASALA
 const pupils5R = [
   { name: "Elbek", protcent: 95 },
   { name: "Zafar", protcent: 78 },
@@ -47,7 +47,7 @@ const avg5R = pupils5R.reduce(
 
 //====================================================================================================
 
-// 6-MASALA (Count passed and failed pupils)
+// 6-MASALA
 const stats6R = pupils5R.reduce(
   (acc, curr) => {
     curr.protcent >= 70 ? acc.passed++ : acc.failed++;
